@@ -1,0 +1,24 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Pytest cache
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor-specific files
+.vscode/
+
+# Local learning experiments
+ast_experiment.py
+oop_practice.py
+test_tool_call.py
+test_tool.py
